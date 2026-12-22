@@ -1,6 +1,6 @@
 # 如何添加友链？
 
-![Friend Links Check](https://github.com/csy214-beep/pblog-comments/actions/workflows/check_friends.yml/badge.svg)
+![Friend Links Check](https://github.com/igugyj/pblog-comments/actions/workflows/check_friends.yml/badge.svg)
 
 <!-- [![Sync to Gitee](https://github.com/csy214-beep/pblog-comments/actions/workflows/sync-to-gitee.yml/badge.svg?branch=main)](https://github.com/csy214-beep/pblog-comments/actions/workflows/sync-to-gitee.yml) -->
 
