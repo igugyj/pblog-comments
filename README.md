@@ -2,7 +2,7 @@
 
 ![Friend Links Check](https://github.com/igugyj/pblog-comments/actions/workflows/check_friends.yml/badge.svg)
 
-<!-- [![Sync to Gitee](https://github.com/csy214-beep/pblog-comments/actions/workflows/sync-to-gitee.yml/badge.svg?branch=main)](https://github.com/csy214-beep/pblog-comments/actions/workflows/sync-to-gitee.yml) -->
+<!-- [![Sync to Gitee](https://github.com/igugyj/pblog-comments/actions/workflows/sync-to-gitee.yml/badge.svg?branch=main)](https://github.com/igugyj/pblog-comments/actions/workflows/sync-to-gitee.yml) -->
 
 欢迎来和本博客互换友链！你可以通过以下任意一种方式提交你的网站信息。
 
@@ -37,6 +37,7 @@
 
 - Fork
 - 编辑 `friends.json` 文件（若不存在请新建），将你的信息追加到 JSON 数组中
+- 检查 JSON 格式是否正确，括号和逗号都规范吗
 - 提交 Pull Request，等待合并
 
 ### 3. 发送邮件
@@ -113,7 +114,7 @@ Thanks for your review, looking forward to the mutual link!
 ```json
 {
   "name": "Pfolg",
-  "link": ["https://pg25-lsae.eu.org","https://github.com/igugyj"],
+  "link": ["https://igugyj.github.io","https://github.com/igugyj"],
   "description": "Seeking between the ebb and flow of binary tides.",
   "avatar": "https://avatars.githubusercontent.com/u/237149328"
 }
